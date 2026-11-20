@@ -14,8 +14,8 @@
 
 .iotmap-divicon:focus-visible {
   outline: 3px solid black;
-  outline-offset: 3px;
-  box-shadow: 0 0 0 6px white;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px white;
 }
 
 .iotmap-divicon:focus-within {
