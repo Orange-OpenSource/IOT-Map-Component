@@ -24,11 +24,11 @@
   "homepage": "https://github.com/Orange-OpenSource/IOT-Map-Component#readme",
   "devDependencies": {
     "@ouds/storybook-theme": "^1.0.0",
-    "@storybook/addon-a11y": "10.6.5",
-    "@storybook/addon-docs": "10.6.5",
-    "@storybook/html-vite": "10.6.5",
+    "@storybook/addon-a11y": "10.6.9",
+    "@storybook/addon-docs": "10.6.9",
+    "@storybook/html-vite": "10.6.9",
     "iotmapmanager": "file:src/iotMapManager",
     "mkdirp": "^3.0.1",
-    "storybook": "10.6.5"
+    "storybook": "10.6.9"
   }
 }
