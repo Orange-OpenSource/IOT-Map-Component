@@ -1,0 +1,18 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{d as t,l as n,n as r,p as i}from"./stories-DE80VhpN.js";var a;function o(){return(o=e((()=>{a=[{id:`s1`,location:{lat:44.895,lng:4.87},template:`square`,status:`warning`,tab:{content:`H`,type:0}},{id:`s2`,location:{lat:44.895,lng:4.875},popup:{title:`Ecole Jean Rostand : `,body:`<a href='https://bv.ac-grenoble.fr/carteforpub/uai/0260969M'>ici</a>`},template:`square`,status:`neutral`},{id:`s3`,location:{lat:44.895,lng:4.88},popup:{title:`<img src='assets/icons/School.svg'/>`,body:`Collège Debussy`},template:`square`,status:`warning`},{id:`s4`,location:{lat:44.895,lng:4.885},template:`square`,status:`alert`},{id:`s5`,location:{lat:44.895,lng:4.89},shape:{type:1,anchored:!0,plain:!1,accuracy:200},inner:{icon:`iotmap-icons-bluetooth`,color:`green`},layer:`Etablissements`,status:`inactive`},{id:`s6`,location:{lat:44.895,lng:4.895},template:`square`},{id:`p1`,location:{lat:44.89,lng:4.87},shape:{type:1,anchored:!1,plain:!1},layer:`Etablissements`,inner:{icon:`iotmap-icons-School`,color:`blue`},status:`positive`},{id:`p2`,location:{lat:44.89,lng:4.875},popup:{title:`Title`,body:`Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et.`},shape:{type:1,anchored:!0,plain:!0},inner:{icon:`iotmap-icons-School`,color:`navyblue`},layer:`Etablissements`,status:`neutral`},{id:`p3`,location:{lat:44.89,lng:4.88},template:`monument`,status:`warning`},{id:`p4`,location:{lat:44.89,lng:4.885},template:`monument`,status:`alert`},{id:`p5`,location:{lat:44.89,lng:4.89},shape:{type:1,anchored:!0,plain:!0,accuracy:300},layer:`Etablissements`,inner:{icon:`iotmap-icons-hospital`,color:`white`},status:`inactive`},{id:`p6`,location:{lat:44.89,lng:4.895},shape:{type:1,plain:!0,anchored:!1},layer:`Etablissements`,inner:{icon:`iotmap-icons-map_pin`,color:`white`}},{id:`c1`,layer:`circles`,location:{lat:44.885,lng:4.87},shape:{type:0,percent:75,anchored:!1},status:`positive`,inner:{icon:`iotmap-icons-vehicle`,color:`black`},template:`vehicle`},{id:`c2`,layer:`circles`,location:{lat:44.885,lng:4.875},template:`vehicle`,status:`neutral`,tab:{content:`ABC`,type:1}},{id:`c3`,layer:`circles`,location:{lat:44.885,lng:4.88},template:`vehicle`,status:`warning`},{id:`c4`,layer:`circles`,location:{lat:44.885,lng:4.885},template:`vehicle`,status:`alert`},{id:`c5`,layer:`circles`,location:{lat:44.885,lng:4.89},template:`vehicle`,status:`inactive`},{id:`c6`,location:{lat:44.885,lng:4.895},popup:{title:`<img src='../assets/icons/temperature.svg'><br>`,body:`La <i>température</i><br><b>de 18°C</b>`},template:`square`,status:`warning`,inner:{label:`H`,color:`black`}}]})))()}function s(){let e=new i,r=new t(e),a=new n(r,e);r.init(`iotMap`),a.addMarkers(l),removeEventListener(`DOMContentLoaded`,s)}var c,l,u,d,f;function p(){return(p=e((()=>{r(),o(),c=`<div id="iotMap" style="width: 1280px; height: 720px"></div>`,l=a,u={title:`Clusters`,parameters:{layout:`fullscreen`}},d={argTypes:{markersList:{control:{type:`object`,value:l}}},render:e=>(console.log(`render`,e.markersList),e.markersList&&(l=e.markersList),addEventListener(`DOMContentLoaded`,s),c)},f=[`Clusters`],d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  argTypes: {
+    markersList: {
+      control: {
+        type: 'object',
+        value: markersList
+      }
+    }
+  },
+  render: args => {
+    console.log('render', args.markersList);
+    if (args.markersList) {
+      markersList = args.markersList;
+    }
+    addEventListener('DOMContentLoaded', update);
+    return template;
+  }
+}`,...d.parameters?.docs?.source}}}})))()}p();export{d as Clusters,f as __namedExportsOrder,u as default};
